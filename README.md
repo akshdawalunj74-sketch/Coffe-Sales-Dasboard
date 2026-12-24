@@ -1,4 +1,4 @@
-# dashbord
+# Dashboard
 ☕ **Coffee Sales Dashboard | Data Analytics Project**
 
 This project presents an interactive Coffee Sales Dashboard developed using Power BI to analyze coffee sales data and gain meaningful business insights.
